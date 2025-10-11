@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=nkseth&label=Profile%20views&color=0e75b6&style=flat" alt="nkseth" /> </p>
 
-- 🔭 I’m currently working on [Buildbear](https://www.buildbear.io/)
+- 🔭 I’m currently working on [Safhire.ai](https://safhire.ai/)
 
 - 🌱 I’m currently learning **Web3 ,Solidity**
 
