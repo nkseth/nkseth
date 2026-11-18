@@ -1,28 +1,29 @@
-<h1 align="center">Hi 👋, I'm Nanak Seth</h1>
-<h3 align="center">A passionate fullstack developer from India</h3>
+# Nanak Seth
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nkseth&label=Profile%20views&color=0e75b6&style=flat" alt="nkseth" /> </p>
+AI engineer. I build AI systems end to end: retrieval with measured quality, multi-step agents with tools and approval gates, document and voice AI, and the queues, workers and deployments that keep them running.
 
-- 🔭 I’m currently working on [Safhire.ai](https://safhire.ai/)
+## Public projects
 
-- 🌱 I’m currently learning **Web3 ,Solidity**
+| Project | What it shows |
+|---|---|
+| [**hybrid-rag**](https://github.com/nkseth/hybrid-rag) | Vector + BM25 + knowledge-graph retrieval fused with weighted RRF, input/output guardrails, per-request tracing and an eval harness. Hybrid MRR **1.000** vs vector-only **0.944** on the bundled golden set. |
+| [**explainer-video-factory**](https://github.com/nkseth/explainer-video-factory) | Agent pipeline built from Claude Code skills: topic → research → script → Manim scenes → ElevenLabs narration → Remotion captions. |
+| [**docling-document-api**](https://github.com/nkseth/docling-document-api) | FastAPI service for text, tables, images and OCR from PDF, DOCX, PPTX and scans, packaged with Docker. |
+| [**copilot-dev-skills**](https://github.com/nkseth/copilot-dev-skills) | 66 GitHub Copilot CLI skills for full-stack development. |
 
-- 📝 I regularly write articles on [React and Next js](React and Next js)
+## Also built (private, walkthroughs on request)
 
-- 💬 Ask me about **React,Saas, Next js ,Blockchain**
+- **Multimodal LangGraph pipeline** that turns Instagram travel reels into real places: frame extraction, transcription, vision OCR, chunked LLM extraction, then Google Places enrichment. Runs in production on BullMQ, Postgres and Redis with Docker, nginx and CI/CD.
+- **Agentic OS**: a voice assistant with local speech-to-text and text-to-speech, Composio app tools, approval gates on every write, a permission model and per-run cost logs.
+- **Voice sales agent** on ElevenLabs with tool calls for booking meetings and capturing leads, plus prompt guardrails.
+- **Document AI services**: LLM invoice extraction to Postgres with cost tracking, resume parsing, structured job-description generation, and a PDF citation viewer.
 
-- 📫 How to reach me **nanaksethh@gmail.com**
+## Stack
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/nanak-seth-502b54133/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/nanak-seth-502b54133/" height="30" width="40" /></a>
-</p>
+LLMs: Vercel AI SDK · LangGraph · Claude Code · OpenRouter · Azure OpenAI · Gemini · Transformers.js
+Data: Postgres · libSQL/Turso · Redis · BullMQ · Prisma · Drizzle
+Apps: Next.js · TypeScript · Python · FastAPI · Docker
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com/amplify/" target="_blank" rel="noreferrer"> <img src="https://docs.amplify.aws/assets/logo-dark.svg" alt="amplify" width="40" height="40"/> </a> <a href="https://appwrite.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/appwriteio/appwriteio-icon.svg" alt="appwrite" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.electronjs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/electron/electron-original.svg" alt="electron" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://materializecss.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/prplx/svg-logos/5585531d45d294869c4eaab4d7cf2e9c167710a9/svg/materialize.svg" alt="materialize" width="40" height="40"/> </a> <a href="https://mochajs.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mochajs/mochajs-icon.svg" alt="mocha" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+## Contact
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=nkseth&show_icons=true&locale=en&layout=compact" alt="nkseth" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=nkseth&show_icons=true&locale=en" alt="nkseth" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nkseth&" alt="nkseth" /></p>
+[LinkedIn](https://www.linkedin.com/in/nanak-seth-502b54133/) · nanaksethh@gmail.com
