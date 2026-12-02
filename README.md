@@ -29,7 +29,9 @@ AI engineer. I build AI systems end to end: retrieval with measured quality, mul
 ## Stack
 
 LLMs: Vercel AI SDK · LangGraph · Claude Code · OpenRouter · Azure OpenAI · Gemini · Transformers.js
-Observability: Langfuse · Sentry · tracing and eval harnesses\nVoice: ElevenLabs · Recall.ai · local STT/TTS (Parakeet, Kokoro)\nData: Postgres · libSQL/Turso · Redis · BullMQ · Prisma · Drizzle
+Observability: Langfuse · Sentry · tracing and eval harnesses
+Voice: ElevenLabs · Recall.ai · local STT/TTS (Parakeet, Kokoro)
+Data: Postgres · libSQL/Turso · Redis · BullMQ · Prisma · Drizzle
 Apps: Next.js · TypeScript · Python · FastAPI · Docker
 
 ## Contact
